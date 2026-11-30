@@ -117,8 +117,4 @@ No Eclipse:
 - O passo de refactor é o momento de remover duplicação, como aconteceu entre `Dollar` e `Franc`.
 - Com o tempo, os testes funcionam como documentação do comportamento esperado do código.
 
-## Referências
 
-- Beck, Kent. *Test-Driven Development: By Example*. Addison-Wesley, 2002.
-- Valente, Marco Tulio. [Engenharia de Software Moderna](https://engsoftmoderna.info).
-- [Roteiro original da aula prática](https://github.com/mtov/AulaPraticaTDD).
